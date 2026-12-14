@@ -2,8 +2,6 @@
 
 ### Вайб-кодер | Превращаю идеи в работающий код
 
-<img align="right" width="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWdtdG93bHFqZ250eGl2NnRqcjFmZ3VwazFqczJnbWl0dGY2eDFpZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HgwGsXF0aiuM/giphy.svg" alt="coding vibe">
-
 Я увлекаюсь **вайб кодингом** — когда код рождается из вдохновения, а не из отчаяния 🚀
 Мне нравится быстро превращать идеи в живые проекты и продукты, которыми можно поделиться с миром.
 
@@ -18,8 +16,21 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 🎯 Навыки
+
+- Junior Python Developer
+- Vibe Coder
+- Prompt Engineer
+- LLM
+- AI Assistant
+- Chatbot
+- Marketing Analytics
+- Automation
 
 ---
 
@@ -28,8 +39,17 @@
 | Проект | Описание |
 |--------|----------|
 | [**Мастерская**](https://ipdima.chatium.ru/masterskaya) | Реальный проект, созданный с помощью вайб кодинга 💜 |
-| Лендинг «Вайб-студия» | Адаптивный одностраничный сайт с анимациями на скролле |
-| Погодный виджет | Виджет погоды на чистом JavaScript с открытым API |
+| [**vk-ai-chatbot**](https://github.com/AnnaZelenograd/vk-ai-chatbot) | AI-чат-бот для VK-сообщества — на базе GigaChat & ProxyAPI с базой знаний |
+| [**task-dispatcher**](https://github.com/AnnaZelenograd/task-dispatcher) | Центр задач: дашборд, который объединяет запросы из пяти каналов в ежедневное резюме |
+| [**lisbon-trip-planner**](https://github.com/AnnaZelenograd/lisbon-trip-planner) | Адаптивный план поездки по Лиссабону: маршрут по дням, бюджет, брони и чек-лист |
+
+---
+
+## 🎓 Образование
+
+- Курс «Нейросети: от принципов к практику»
+- Практический курс «Вайбкодинг, доступный в RF» от Университета «Зерокодер»
+- Многочисленные интенсивы: по нейромаркетингу, веб-разработке на зерокодере, промпт-инжинингу, вайб-кодингу
 
 ---
 
@@ -48,4 +68,3 @@
 в работающий проект 🚀
 
 <!-- 💜 сделано с вайбом -->
-
