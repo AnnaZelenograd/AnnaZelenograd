@@ -23,11 +23,14 @@
 
 ## 🎯 Навыки
 
-- создание лендинговых и других сайтов
-- создание ИИ-ассистентов (AI Assistant)
-- создание чатботов (Chatbot)
-- создание дашбордов с маркетинговым, финансовым и операционным анализом (Dashbords, Marketing Analytics, Financial Analytics)
-- автоматизация с помощью ИИ (AI Automation)
+- Junior Python Developer
+- Vibe Coder
+- Prompt Engineer
+- LLM
+- AI Assistant
+- Chatbot
+- Marketing Analytics
+- Automation
 
 ---
 
@@ -39,6 +42,7 @@
 | [**vk-ai-chatbot**](https://github.com/AnnaZelenograd/vk-ai-chatbot) | AI-чат-бот для VK-сообщества — на базе GigaChat & ProxyAPI с базой знаний |
 | [**task-dispatcher**](https://github.com/AnnaZelenograd/task-dispatcher) | Центр задач: дашборд, который объединяет запросы из пяти каналов в ежедневное резюме |
 | [**lisbon-trip-planner**](https://github.com/AnnaZelenograd/lisbon-trip-planner) | Адаптивный план поездки по Лиссабону: маршрут по дням, бюджет, брони и чек-лист |
+| [**EventFlow**](https://github.com/AnnaZelenograd/eventflow) | Адаптивное веб-приложение для Организатора образовательного события: регистрации из формы, писем и таблиц, импорт CSV, экспорт и восстановление копии |
 
 ---
 
