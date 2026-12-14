@@ -5,8 +5,7 @@
 <img align="right" width="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWdtdG93bHFqZ250eGl2NnRqcjFmZ3VwazFqczJnbWl0dGY2eDFpZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HgwGsXF0aiuM/giphy.svg" alt="coding vibe">
 
 Я увлекаюсь **вайб кодингом** — когда код рождается из вдохновения, а не из отчаяния 🚀
-Мне нравится быстро превращать идеи в живые проекты: от первого `Hello, world!`
-до продуктов, которыми можно поделиться с миром.
+Мне нравится быстро превращать идеи в живые проекты и продукты, которыми можно поделиться с миром.
 
 🌱 Сейчас углубляюсь в **HTML**, **CSS** и **JavaScript**
 💬 Обожаю экспериментировать, делать красивые интерфейсы и не бояться пробовать новое
