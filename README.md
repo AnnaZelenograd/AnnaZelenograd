@@ -23,14 +23,12 @@
 
 ## 🎯 Навыки
 
-- Junior Python Developer
 - Vibe Coder
-- Prompt Engineer
-- LLM
-- AI Assistant
-- Chatbot
-- Marketing Analytics
-- Automation
+- создание лендинговых и других сайтов
+- создание ИИ-ассистентов (AI Assistant)
+- создание чатботов (Chatbot)
+- создание дашбордов с маркетинговым, финансовым и операционным анализом (Dashbords, Marketing Analytics, Financial Analytics)
+- автоматизация с помощью ИИ (AI Automation)
 
 ---
 
